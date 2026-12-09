@@ -1,9 +1,9 @@
-<h1 align="center">tiny-extract-0.8b</h1>
+<h1 align="center">tiny extract 0.8b</h1>
 
 <p align="center">
   Full-parameter SFT + lean GRPO post-training of <code>Qwen/Qwen3.5-0.8B</code> for multimodal structured JSON extraction.<br>
   Tested on 663 held-out records across text, image, and audio against the Structured Output Benchmark (SOB).<br>
-  One 48 GB L40S GPU, under \$20 total compute, 100% text JSON parseability.
+  One 48 GB L40S GPU, under $20 total compute, 100% text JSON parseability.
 </p>
 
 <p align="center">
