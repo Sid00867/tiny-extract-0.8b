@@ -1,0 +1,4831 @@
+[
+  {
+    "modality": "text",
+    "record_id": "eb9e64eba071cfb047a2b2381a7cfc980faa197e326a4f695351e1684abb4c70",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "9432b362327c539a261d284c397fdc6c5bdbd28a19370498ec4b4d8844d6d57c",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "6e17f1852cf5399825b6599e5a1502cf018c326375ab5eabf7e903272ab5972a",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "e109d47f17f252aba18dfadfc0fd25c057d36c6b1b8d49d182da3b30cfed01f6",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "5efeb46366721cb1d48aa2e28bb9d794a265258063ba21dc6aba38de8d4a03da",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "864ed1e908eef26043083125ce57e60073a890c62d0786779929c6153dc04e85",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "85eb1ceb94092d644596cbc66e4134ee1a15d2f39cce1dce66b67041b4b476a1",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "44dd951fbd580b5620fe2c37fd92e1d6db6d23dfc73a5832e6d3d3bdfb61057a",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "d6a185501694b132fa86f4ba2fd309f5cae833ed6ed0b43311e4567867686dad",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "fe10ee8bd328a681921491e4bbeec980ec7b642f05f0f0c8a02c5d38b3818502",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "70c16c950aecf7f8f33ee943d2098ba777c43aa4154c4ef4fd1538355222431f",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a7bf479809d1eedfa4da6aa9fc4dd733ae46282327f110217aa5656d99a7647a",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "0a304f8904a84b88a04f6b41b20d299d65c96a4f295b1ac2bb1e39e058eb0600",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e54cc1196f402d61a56f164cedabff592316cae1c7786e15db8a5b86e30083f0",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "92392c7cfa1637941f813d025c425af74b9f461fb96204ebdbccebf67700efc0",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "4d5750d2d0b8fef590fb1af8d360debc8da0d7b92426bdf719863bfd7c7bfe53",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "b0ee5b51ed001a6525a82a51b05c59d78bc636582f2abd9a05eb5124bf0d6c9a",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a231726f81a5684257ad7ce16ad9d0496632e8ab069f6b02c5cfb137986ebb3a",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4aea7fd1a2c266672dc02340901e437382412d21d3aead3a6f7e2ec9b2a5bbd6",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "cca8816363a083914d8dfc8e574352ab99143b5c878b6badcb82575505ab597a",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "71124cc15d730af8e3e21c1dd31286beef9dee80ed9df631f8f6e53b666b8928",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2f0badf0cce2b0d052347bc9ab1f4dab684ccaf0e1709d12a10b81dbeb0d259c",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "fe12bbcf32fdff1749d434f815731b48087c2bd741f0e7684d08a7a518ebac1a",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "190787528bc0bc75c5853361d6f5cbb50a103ba908ded153a529f517ecbc27bc",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "9600d628d0824e531e6d43d258e8487fdd6bef92bf36bad1e3ac7bfb8654d87b",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "28d98953ce1b0da72a131218567749ab5bd47eb2dba9e1a2fe85c948b4aa48cd",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d0359053bd0680cdeb18876981a2b404eeaf8f2ee324335aca2cc27185d6efc0",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4cec00e1459528d62c48b073912dfef51e86113db1b72db09d03fc55af13b572",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d1abd25b251509f630b42875ac4c8561b419fb9eaad92f649ebbf23ed2e14f9a",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "7adc605b40521e6e0878d324a98a0833dbd21bbfed59a25152d554a6b6a17b99",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a7615b0be2952f45cb5befb559480efd2927f1c472a877344a1d77a25348daf0",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "3808a6c2ce225191f26e4106946cf49faf7e69adc408b18b7050c94f11e15f57",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "7f32756bfea146977896fbf17c53bf58af7c8267795628aa7824e7b7245bfdb7",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "0d47ddefa85c23e504e263ed17546977a76e22be338bdda23ff0443a46a3f04e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d3c0147605ff3f89959e6a21a8c101668a8febab1b3c2dea77f4d277fbd34d1a",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b87a47f379866df9804e9264235946ce51a6cd232c0b1bafdca3dca573b474eb",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "1c19b3f73b86234ebe5abc12081285ae55d4bfcff993f931a0cc24bb73f7372a",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "321ea44b1ef86ee458afbc44db87d297cdd79139b3cbb860956e4f7f56b72164",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "685b5929158924724daf1ff9cd7f7553ef41d05e1a595de4752c3980db8b54f0",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9682d3f1ae7abc05bba0e6f782cead35c34fc4498f638baa8b8d404022facc6f",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "7f4b32e9314f04b07867a8bb79709bf5a79fb858dfffd29555d04ef7784fd4c3",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "a94dc09eea270df89f82e34bb90149cafca681ce6bafff101bd12e7944193738",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "5e15a9306c5930a41b84c47f24a2127240c5e993a040c27c2fe78e599a9e5a01",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a7b91fe29858b0da2ae22d6a1fa50ac2df04ea910ff418a7f803442459d35c3a",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b707fa1c6449a9a7d44d459933774adcf756e099cbb7ef47b18ecaf779010abb",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "2b394e01dfbf470e2d219cd9fb777198399bd98b326d111ffb0ab55ffe7b3f86",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "3e1f9b112e69f40af911c9e4beba836bc51fd4461dced8a04d0711cb6bb413f9",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "835d1b62bc444bb4e7a364e7b62a9bde46c95fccec97312386085576ad9ac3f7",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "5388d82440ce956616b661c18ffb26a6a827e9dda04c247be31e29d2332cc1d7",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7bcd8ee90fa6c26b0218ed2ca82b724e35ee137ccf3619af5ec931d144dbaaf3",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "cf87995b39929f3a93baccce314331c9e84189488dd22a51d5a71803b3c7fd12",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "f434ac2424b0ae777362fc971f81f244273b34bcb2dc4301073b0c1e75c4760b",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1a6fea8852080eadc481335f9d6ab22fa1fa5ba23578ddec03daf82381489f6f",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "00b5e19b3fae55a837a23f7ea009ee0ce6b906120d7343b1b9cdad4274780e77",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "3f09079f88d03573779594e93138da525104fcd29a8158947c7a3b2f446defe6",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "846818922aa45c7654dd3fa000a81dcb97568e5bb67e8596e5cd453c16651ce8",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "6809a5a41fa7751fc6be1335f428382a1e158cace3e1f9dfa7fb44cff6602888",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "b9d5d606111bc8e214d24bc6ce320e07cff8a9d9a18f9e5bb494824690b7dc34",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "434121ed6503cd5d9c9bf57f60e581e520149e484713fa317f038b59cebff1d5",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "49362dc65ac08ae62118a65af3c857b7563dac92776674f4567cda884168c860",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "c26a235121ba2987876d326fb33bfce4e0d6227b2184cf9b4735ab390be7d769",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1fe4c5eee919b26761f05c9a6b1a72c890c0419f82472e3de0338a2d55a239df",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "77b2f2711dc2d04b2804f714129bee8a28da2b7e044f404c42f7fa2b479fd3a0",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "f2e5e8aba07fdd5423ebc8c16f1f76f6d6690169b8fda6848fb258818394f3b8",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2020d0c2152b2591a032965e08ab54e7d1994d0b046e2ccd11533613bd2b59cd",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "f167f976b7fd732be257cd75dd768fdefc9dd5c340bf4c8735a4eeab83f45580",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "7831a3a7e6dcda25ff9e99743a11b2e77ab7aa7502c3ac651aa0ce132759fc9b",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "803ec14910dd46ed540b4ec517e674b28027ddc465516f74b35ce5efe4e2884c",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b5bab2becdc1f48e9cb9c1aa13c0148ed041492177c74c384784807b3bf65250",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "0c258983a4c31102f7eaf47033af9cc049d20fb21e705a138407f97a9080f82a",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "a828c80de470240d1f2f9e499c1035ef343788df9cc78d1b87afa09a0f6aabbf",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "3d202d386dd36b9144a43884d830949014d0067514ea3306f83f7930853b54dd",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "cd523b3775a671238dccb120822127bb50a3ebe4e01867ce5400631842d34750",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7c021767c1e98b48c7b984eaf89a0e1d7e6c67175fafdbccd807ded6d447e2eb",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b9ccec2851f3c233b63cb62a6f01c47abb222d8f0d1de6568fea90b0e702b682",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "d3f3b7f37013a001fdee216d98083f00075c0187cb1828399e6e4e7fba80aa50",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e09e346584e931d40a2d0a004be8585780dd360f962320504854fcd1e74598b4",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a43dd89d83778b591575341aded02b5fc3d73d4d71fcdd9b78c9efc28c7192e5",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "572f4e7212dd0cc6ba38ffc60edb8e73c865aa8407dd091a3c4431572e79af61",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1036cc2cbe103a00c2fee50e1fd3e35a27ba34ea62ccdad6a91702f60625ce65",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "88ebd5c835a040107aa7be91689fe1aad19a3224d5a35cc7e92786d73b691f44",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "dcad341404bd3ea05e269b604b4ac3e8a4575f0371cfaf074cf86120e3130110",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "88e7872f9088490881dff8a2531184239681750f2853430a417d983eee8df59d",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e9c2c60e621b2aeaecdf4d3c4615b55e675aeb849d65e888981563f98daec20b",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b54e205e29d51449083ec4939345609a2793c4325da0b2c492e0d774a8b53b14",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "53280ed1053825f82ad6c9e660b4ab9006c1afd521befec241133b038f388b67",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "f3e2e5214145336df64eb3146e490f7771bf1f0899f9a9e2894bc29a38c1812d",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4485a1461ec4bf6cae9bad2d180ce2a0bb5e157206d29868e11e4866f28b1132",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "47d01eda3c7bf1453ce3f49f0c31ae616fcca6bb197dbca4d12451b65b29f3c0",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "0bc080a32aed6bfc7a09bbe6d8b5357247fb69ff8202e0969cea290cd7089042",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "96d7e21e2d904fa4684383997b4982aa063c09386f47f1f3094bf738f2156982",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "45c7f4c3da50155df2574237550d8d3ce4e1222b8094ce02d5cde2c3f3e2f8d2",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b24cd608166e13e78e71341f08cb3193da3bb2332b75c6ba5c21f8937ba88356",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "3ef36d7d2722c28004a070d249c61995127ed8292cae085d514a199685439896",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "039d4e438ccd037e53318d02ba41dd22206627a412df10fac885c14b9b5ef166",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "49ce1bff0c662b2957df26c0d1cd554d840189c821973ba5c3ed382292e65047",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "c3bbe9c13d3f2e95945fd5768a9c6aeb1739a13a5ee1818a7ec9c46d076ad9cd",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "1d048dbbca71c914c7cc54452ac5bbdd8c08350bc4cdca5bb0518356a4cda63b",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "ab709d2df935af4eeff3ed6e294df4016e87e0cba59c784921887905c1613b03",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b1602780ea58c849e0840dd4018172a9931d45aaab728dae0b07dd5083592605",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "45b70357fad31fa62cb60d9d7199b77d8ec1e0ae3dff92f150dd6e42eb6e906d",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b2264d86442739799039df0e99845fb6b17757d6d95886d9cb69a911dcd196be",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "53d1918714588b430c6a1a6b8290ced8974140abbb7e3c077e977f52287db172",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "928392327d6b5f854170d77ff46f047bea819563b22ca7eda52d284f8a66c202",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "ea92a43abdc412adf5abb7102b4e49e5eeb6478d579863423138db0d8c2e09b8",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b7bf8f866f984734c63a3e1b36e8cf9417fe8e6c787492c3edd7d9dc39fe5936",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "ea2f04cc0645f567d0a4bb1477c957d9a6cf9848d6e6ae590674c8b95c2479d0",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "5d5fa8bf257f659ab064f8823e253b2538552c82c015bf97837360ce5250da34",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "aed11da784d43bbd37d6b636d4187a45ed713f1a21a47485337fe2572669b8a8",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "6c03a0d1c35ad0bbcd0f5641e29a47b27a9f1548996bc9a66053e377e2499c33",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "54f56f3ab2945bcfb610de9a4231b9b438dbb84a4bb2f7fcb8be0950dbd74c7e",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "c90eb254acb4c0b5df592ad2b60eb7fabe3d241c6322ff61abaf35209610d156",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "30718d2a1e2cd49b9b077aa8b2660bfb02aa5f697c8980412ef5fb86478b8d40",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a25a7dea981431b8fc1df1b8f9f8b6d171086bf404f702c327d7e3ab8432a5c3",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4b434940e6c085c7db75142a97f78620b5d68602dd20c05869bd5eec49d8ef15",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "48f0ba0aae80e8442075584cdec0487a3b589032cc7de6bcd7112f45c1f94be8",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "cd9528907149262d44bbd86421a2898408c42c1ce45eb571788ab24242dc712f",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a0d14d2e0617b54d5252f3f91978e53b85fdab55158d83cab1e065a7db74f6e9",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "344dc25e245b17c2a4aa180bd92d182aca5f29deb9d03924c3dd0b7584a010c4",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "dd09f8bc3f7c686b52f0a28c67dabd383a78dc4b27d2eaccde4231d8733b2642",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "54eade0f0a55e43ec67f7e9b8b1437a909435dd006e0253e172a18e6c09af4f4",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "97680e0d7237b52f5d9d18bb403617a6162c1f539ea2e0bab0e0629a43b9c59f",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2fc7834a4c88870d6aaabfedad4a76b9ab49b0b977dc1e57fcaa031ea504f214",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "00636748c6803c5b94fe64ec0863398d8a23823157817c678c65503814b6f609",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "6e6da29227720fa93b1198a57070b4e354ac7a73e31e14a2f04ac5c1e50f50b1",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f69967a843e1d4cbaf18fd532ea8e553af144e0fc5a07f4bfb19980b210f7ef9",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "146854b9412a2a44d8971f584b0ef50adfc9fc67920c1b3fb91676d44fa173d3",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7a9b15136d52e737efc35454aa9b01028ae7b6e6b908e36f4c535f3bbb4bf71b",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7825e707dc0616a57a47e2d208071ffd9823693a2e0ad1a3b25b41cf8deba7b9",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "8e72e0a560eab5e5c1ef4c74d7310bc29067f28e2d08e306f6a6c8c39a7b6be6",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "ce6fe6b0772244e77ced650a524a4c9a55e621aa805b49d46f9f47e43eba2c8c",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "d2b09ca512209f5078643d22a7657fe3f521a66f245768095b7cfb732682320e",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "354299771ec5c721c87a9a613c5f1ed0007ded7f05eb2341d25ff095452756d5",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "63b6ca74ade979491841656de6a0fa61418a21700630433f9ac89311bc0c2b0c",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "728d8c32e4d0addfec52a77bffd2776674cd61c611cc67def0910a9073c3beda",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "28b5c284bb3e8b5e4dd8c96e52ae885be32fede73cbde5d5639354993cc7850e",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "c14e078043690cd56316e0e3111938fe5a7b24d6a5f86651e3c77e5c6b567141",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "cb808cef17ecad6d757d22018065b2d4c340563fe0cdc9f686060fae3a495a76",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "72b2e2e59fcf542ea2e33b8a5a365c6c80ff687900d46b2e98c7fd5bc0466155",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4b599907160cb306037b6b023d23e7b8926448e7a0ffc15b20b946b63ed3863d",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "615e9b4db85ac9c26811d2196e8120499c80df7551d36019cb1bd5ea5d269848",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "d682ac080bd41f093a1486f7dc7035f8cb2dc9019086a4773959d7f101d98c8a",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "035da60e80517ba8a75866063def7ba254fcdd33e97fccc7b58ffa23677ee66a",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "039a46bb3317214d0bcdf105b31e1b499e8447a154de44b76aff4f1ccebfed18",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "203331d1202dab3db7c518f3b005d318656e847d793089b81ccfd47df4c9a992",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "56d12012ae21e9b1ad3267145f8f7b16891f180153f17a4f07f2008b8c78156b",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "611844d0fe5a7a248736df693b25afb5e3678c5e906af14e93b7a927058539b3",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "8d0e4f80691ec372326d38c3f3fae29ca4249b6e8c2dbb1c32eed1235de24961",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a9bad6f06f264c6833d8b83eee012acbbf0384067362252e320a3c3fbcb4bc27",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "37b1c8d253f7f8b81b8483428858cd7197af23b2268f490c783cfa21c2a09fb5",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "3f2d25ac301e78a46c7359989fa7efc73be6b80ffa2ee03652e00087a12362ef",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "7725fed340c44227488a838ea6356d96a858fa7eae54a6d2248db8fd3878f404",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "e39998abf4bdde165892a8045860d7a3d95ac74a152992849b3429fec9439319",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "41555fa4722426d259fdde8abd1d929ca9d1da1656d96ce849c8e8af84e7d6c2",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b95c6b1f4fc517960001d5b866c3ea872675ca0cc024df33ecb22dab0f2c9907",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a3e37b16affbddfbc0b3cf194ec4ec38060f872e033708d46ff3706d9636e92c",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "9c350fdbfa5424527d8f4ba9f2f5762d26182a226fd555b9b2c6e0542b6ef407",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "5e529b02b088324edb7fe7432359870f89ec41e665c57f4b237e48811d7548ad",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "be79c47d9691a81d0deee7285d6ff49d71a353ea4fb203d434d958947186ede2",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "39e807c0e0c428e5ea6317f6271a8ba9fe9683f9c9a744a2aabc9c02311473eb",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "5d89952162ccb18b319c92c1436258885cf1484a86ed572d5f6b1216348774e6",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "1c806405d55cc67dab5ade3715872eb0a397ff3dec9db67d9a277495d1e00b2b",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "ec273a3d068c863e87fc760d8beb7e9bf12e1e7e83bec6f9024f2c26a97ca90f",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "392a7cbb3d8a2c9cc34fdc44cfe6c096440bc4e18d0bb8923f33126fed202f82",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "897cf465de50cf93929fae68f4354aad6e45edc2f11acaee47733fa0888de369",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7f006d46919b554c45391c32593e5afb99b1fec7b8114648f94049b87b2c533d",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e28e410983fc5e1fa71f669c5a1cb183b2d764f529a0e4f454047e4cb09a804b",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "e049fa5b65ef5a44db6562193cfa6a25e5d7d00187f32ba6cedb9e1e0ee5e302",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "e3b32f9efecf8a317e3908f833172fb0337c2a92fcc5ecb013aad031ac98fdc6",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "350eba330e7871bc2474861867dc86f07b3ef82759ef57ff253be250a3526b4a",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "fc39ae1666e8bf8bb0728bb85f81bd242ca7d8e676f8aaf28b11fef8ddcbea7e",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "120b7d6e991643888ebe83875a6c3411930f5398ca92f5a5d0ad920025869c89",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "852b73af8a28d0949b2255ab3eb23351086091ca5db640a61b67f51c7e8da394",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d1aafde9b00c145b243f74a9880d08a3850535ce76a58d419131268ef672afc1",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "4241f3a955df360fcfaf50d6118aa9bd2c77596865c95a673573860c647599a2",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "bc718c414a63aae1dc0f9c4b87a8b9111f66a153e1adce40d0f11de4d716c724",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "6acbabda21e29f049df34cc5ac6ce1c412ea23166197773153a12eba82172fe3",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "5916f82e01415480985999547c41f6234568988526c04337390cac3820b48203",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "58f7af1bebaccf9766934a15ca719404283fc5a673ac7c9e57e61dae9a12a272",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "67e6d2c32b4d6992c5273ed2af10eb4987a037676e01e07da68ba2685a36eada",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "cd5b9012d3e8a1a14020a5e2f9756114bf9e1f0df81a2d346e996f747121a034",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "7e90591c049a862b8e2a18247e47d823913e701c43a35923aa93541b8f739fa5",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "5b00c61d392bceeba5032b985e30f5107abed0104fd45e9597461624a5204a24",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2b8867a93c8f036bf9f5e1cd5066fd2a3b6e5c6562b996b12045544d6238cf13",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "909977bf537bf0a1d140a53ef73472386c1ff8c2ad3d8deb7152066e62161db6",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "99f29e76c703932f75fb8cb2b6c8a63ebb035a2f2091d660e8e47fba365b1693",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "068a028f7a489e7864eae8c8ced0440da216b631cdcb410aade4df8e20735f55",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "a25399df434fa13c5543e4ac3988ad5acbcf327c82655048fb995a5c7734a0e3",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "530bf7f71f4c141a8cd33514fdc363ca7adc38c9b00b86e25d730fa8be8880b4",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d4922fbd001085b94f0d844cc33bcfd1aa7016fcb979a1e862fa5d1ce2b4b47d",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "aff9ce0ab9fc590f42ce7507ab1bbff200a7c0687aa0a8a6e57855ebeb4a0b3a",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "cb26535de0f6211f177cc49b95a61eb81eec88b6d10b2a24c7c64f6bef807d9a",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "b0b15d8d9d44ce6f5c759cf41dd6b6f90dc34ebff296f038a151f68d02c577f1",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2300ac60545e7845a8780eae08f25c5ed9dbeceeb8ce0775291f15940b5a0236",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "ba21e7b728674633f5144b7a5799b610744f5eeff210fcd3ca0975b948677d25",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "84718b6c4f6e298d764dfd34ae6f0b4aa37004695eec469d295f16cbc9d6b05f",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "922463baa6ab404b3d24a914fdbc83459218dabb4373393e295d8d13e3e283fc",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "80b6750f20c55e6921a9ca59a01037443c34043bc940dc7ade5a23c68a1a082b",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "3eb446924b9664d2b7ffe4157b0e24aed86688433d2fb3ebdb241f48a6c48907",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "a31fd717e6e15756e34a57e1abb75bd9bf22f63df4641abb9ee48c175b8a159b",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "7861a317c267b73c9d23f89059d6bbd7ff659675cad9aeb742cb48074d133eab",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7d01cf6b018e1d2d61288529e9cf630913425ef73f8697e1da4e09f02601de7f",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "2d46e89346088b5e1ee95549ee080591f88e2e4cd8ffbbb7989d554ee47f412f",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2d2bf22847eeafa7f21c5094425cf6e414d5b49f01b9136c60ea58cf329037ed",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "3effc2218d351e080a5f38fa5850662e36332a8bef1979ae39b80b51638e2a87",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "19f3863542316d9fee5cfd218bdbc383ba30b0253a5d99c7e670b6fccfae1208",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "299a94533bfb14d53a1ccc12c5e16e920aa8dcb2fb1c0abc3fc95fa6a9c2f7e8",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "098f60cef93cbbda55045d37adea5c02373756bb18a2ec43beb39f9c77eee26c",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "d3efff380e590992ffd630f7a971c902657bffbfa077dd6bc58dd1380d6cf51b",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "24e620f4a30ff4a5faa2dd3c2a8e899906b39580291e61ab7723283e8c031b34",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "6e123cbd899e12b57674e89f6420158be0efe6f6014e5d8e71df67c43e30cbea",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1e5aa99d449587dd66eb6f038eea2205827cd531337eb53d344477bd61743d84",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "1aeb50f7a6669dadf7270df57c3ee6fa0aa2b27832441ac9e9e232e0d6fa8d8d",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "014db34e79fc97dc277c41540fda18b798db76110d99f891441f39fff42df899",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "65bab83cfcbebc1eac3bf92234a35a90cb8a79591d86e948b1354d8a64c2c2a4",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "236a5b88e40c1956bbaf65b5f10c9221315f6648f91a1c2c07c94c992ce2e993",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "766a2c67bd777a89ec96f9ca2f351a2daef19f1fe293a2becf4c49949face160",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "dd90c71bf3776d9a00f868cfd5f19c094517371205d3e74f7a56a46114c0f6c6",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "dd0edb5df65c097576254c7de83a9e73d4cd12bbbe3686c8b69a20d52f2107dc",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b75b867c48498b8cf2533add2d6ad68c60f15189e7e173024065d768be5f7113",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "5efd87f65511a3bb5f0723a65ac5f31271a6b0766297dbdcef22c0f8d8f62a6c",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "b6e131e80cd2f487fdd3cb4a2b489a59382a4fbebddcad60943ef4eedbd830fd",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "3a9f2f154b47e724c8d9ce0980612df17910a79cf8fcdb6ab7280bcb4c07499b",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4807b6435e5ea2e02f98c498ec7256e40e081b885cad1901b89fa85073ada6fc",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f9c113580675b8b024d0b8e451741c68788d7584431f4425b8b42f9832b5c839",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "6e5d79c7d5d141e72156fe310dd3d39dbfe07a2dbc63d0e1f09d2cc9deffb518",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "3b24115d6852f9a9504f642d5a75c9b86a1e279c93cb46fb772473221f0d6cf8",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9954ee08ddbbee0107eb9a8b70c01f7cd5635a1d14b78a7a1c26d972b7965255",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "627202c081e2adf2ee82111ed075adf8bc2e1d1b951bf95c449c07f8fe5aec47",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "817955f2f79fbf268125f5f01121c7d2659f478c47dab4f1d556ea6edebc433a",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "bec6c26ff4f0bcfe5daa1deba899c6ef24ea108642c2619fd0e558bbe1ad8a26",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "252c28e6476fd65d9e41c3f833787919088545839f351c1501f74c25e7f241db",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "9e14a9774f7709548509b30ea49f6fdaa9003161ccf87c938b43e368f4f382fd",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9670d06d95dc85bb62d133f5f1a39692e72992f8a5f8c3b9d120c83ae9036d3d",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "1c92438a4cce8d7f3a70cd5e38e94def6b5667fb726d4fd6353258acc843f999",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "75c5268b53bd70d19143b76e5e838590cb25a81833007c5e923b2d2874c0cc50",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "f5033151cacd518fc91f0f08217aa257ea66372b90b1035d67f767a92e55b7a9",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a526cb822bdaf9603517d4c5323f2203fb6ecabb382ab523b0c844ddb2e7efd9",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "367da7f6120ded6c9b92dfdf7c4f00053176526f1fb6d87e310c067608ae79be",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "8b88dae8dd481a6b1ebb28bc79bab073c9bdbd19f6495fc72f35220a142e8ac4",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "efa55f3ef2c223775e0ce627c405e6b024f3244af75b4c492013a613f3b9a853",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "d19cafa8615c52090c1ec36dac0e31b3aa5f654a14558825c68ab3aedaa8574c",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f060b67866dc4556f69baffff9763ef33ca73fad367f72d7b4be8ab570d82d6a",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d2d6a67bca7bbea52353405f1b84047fff7e241fe2ebf3c8568b1e756a97d09e",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4855188360a7d5ed5532e7f65ae4facf302674a91d74df0ca1e6d3abe3011eb7",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "c4fe5d0786483202de84269f798a6a508dffe39b8f707f0848d87ea987092a02",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "366858ec79fce0cba1cc41183cc0822c96270a8aa60c9f01095c61bd2537ef21",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "2ccdb994fb5f40855bd8f5cea5d6bd917d3f2ec13463e1b68a7844cccc21398d",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "fac1da1d62e6c74ea5bdb45a23834f4f62f9c0226f241e8906db6718154e2842",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a3cce0f9b55e84aaed37e741e985340653e6d407dd928fab7a187bc92df63e2c",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4f51d2bc68a028f069d57ade9c1847ec2cf87c37c19e1ce24302db633c26cdc4",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9227f66edab682768b68c5f07f44ad2df6f1dd0f1084b0896181a0672c23da7d",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "df8a53b4f92fa0bba1839a27446ab8c232d0008d54c8a6857af8ad1fd5d39496",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "8a4c4c36b759ea642095aaeb872feeced4bc26f0af1ab36089457a1d1b95648f",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "54126bcda56063df2787062bd873df0821960ee20c1bdd23f7da1c8d5f6463b2",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1385fbd98ecda2468ed41e05efc3dff1a29a43e8bc6133583e2eb01a03aef5b9",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4b1a010ba97e711841f5f8de9809b30a60a63a1e56b27129c46f9a17bbf760cc",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "79bff5bf48fdbe5716a7433b42aed216734aa3b893dae998e9f6c31be2953eb4",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "cdfda910f9dc3629da6ee2e49355b99e5f130d89bee51f5a549ef66763d0574d",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "a5352690830cdb4d97dcc2279f84a4dd77f279f3be557738b09b05b5db9dc619",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "be43af85d45c3c1f95e903cebffa126ad4fdaa56fce2c770089c512c6f4f3788",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "ccc49608d470c116adb549a238f24961557c0c181d4f52324c66f0cbc9b49822",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "c59693e92cb30d1437a82fcdc60919ba3d00b3940fa76847c06b5f084b8317cb",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "4ba7031f0945282b2ad6ea9afd136ac683ddcc1c86c8487e91d4d2387ee2ff20",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "30f7da5c9ca76d139449fa22e5f02b5e029664589055b0a677b983a2581a2f56",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "8efa5980f9ba25a1d5fb557d3190c70b89d9689d867b9de0454a29f0532a0f0f",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "ed1442d03005e106f7bca1a4ba1c163207d5cfcc94ebf9c556973488590dafce",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "286cd1f24e6ab903e1a5d0abd07cc8b90a57d141262cb0295c08a38a220744da",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b8801651909a0c0127c9648392bc3432f5d78eb938244f51fa8cf19cd5f28629",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "5dff96e51bf2c38239104c0a7cb047e3f6a76324c421cb1c8fc7501175e527db",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "73cc753a163de20c038254753dd2a4a0b18c016053bfa1e4102fff3db23ab667",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e6b5c9c98efa4b64a00555a5aec1ab3b43df1bef717eb4bf90b14d1832bbb5af",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "5acd8adb81ba52ab2e85f8cb4b9369a91da5969bb512bb2491128de76c2062ca",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "3c4772ba87f9f1e3b13e3ee40a4eb56d1591e2f326fde41ab5fc6c38d96967d1",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b052553ff26a9bef146b3a56c8447aef5a17a6a5b7458825e807c2e8f35fe66e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "30414353eb21924f504342313d64f8deaecee82a4d17bb573e1108273ceeb245",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "9d3f4478e9317eecc3f9896fa145e36dfdc4480a833d11cef8e3848119fbfc35",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "d259cb9e21cbe48522e08e182ba13a165562051ab3951df8e2131fc39a2a9447",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "197a13fd217e0dd78185053cf7dd4d93e09d5c8ca6c564ff06b60907d8cfe506",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d36f64e91305cc46f7607b1639aae4a943a2f57af7b560a232c23812efccb240",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "0e103ddc353a6328f5a7bc78d727fa9d25dc9866cf3cf09ea2b04b60936660cc",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "efdb8907a190f64c07fcb5bd3bfe64f804bb182a1e1a0468d405c7895c95e9b0",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "037e962dc314acac9c973694fc9db2721c553700ad8e493b596c6a93137cc56d",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7dbae6213ed413d1626b52d645402509de68d07ca34946363f53c2647787358b",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "65cadffeab7926a3bed77f9c71a302668e3edc3b78e095a25fbe6cb1f68b7b38",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "604972297d1e1b5f11442fb020127f91ee246e4acaa6115ac478da47dacc42ca",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "64af9e8a153cb77a3084c7533b618d6258728ddf01636c204330f6def6b332f2",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "ad6ffd6eea5f7ab15a0d758aae854c9860356aae28f133928bbb6832465cd351",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "5d5598cf085b7c12bb0eb42189f4f96a998b325a490e11af7fb212b6ce409f26",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "deffb6694a59178bd4529b89aba1dfe9fc787ab20d05f1f0bd08a29f6ed5bde0",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1f09d99142162b62df460be498daa95fb6bdd5bd0803321a061c905aef3f750b",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "059ec0d08f3e5e1a907c67fea31d2ebfa05f240f36b54391f7366f423f08b271",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "70a9d8ccd08f5b4f6770740a67c4f104df816cca465857380e50a6f86bb24510",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "75cbd2595bd425936106be865ee211a0b8e2c6279afc511e6e09f7bba638ae45",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "dfbfd1c57db2fd301347f5b6fffbc427d04124ea9b541f029fcc4556139039f0",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "cf54a64c04d1cc8e612eaef3435db4bbde0f457746edb16ea28b31d90b9bc6d8",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7c1c664a1875c49d490baaa22732e941145afd8ea75a1a9526e7e0c04b3a2162",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "e09b6fae4a0608a497300406350c008b9d07625b0df8110f44b1c60eec49a4de",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d26aed45c4745de1817fd37697b2032739964c54b2c07b9253b6a211c8688aac",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b970268104a08074fbd1a3a89e9f3525b6dfd3484e1e70879d7d4370b9bf5e50",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "db2dec485f74531619a89bb1ccd3876afe9ef0fb4c1910026f52db61e6268299",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7462d3eb09f500cd210588a968bd27ce1ef7c47cb0e723b3cc091ad7a98603f2",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b12a918ec9cb673f32e2efeea65a02fc230ab46b27fa0429d4ba0245c140bfff",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "6f9005d860d932ec1187cb16c6103075bfac5cec7090c351ee185cb4b453186b",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "20a30a3360e32a26b4c5e74af3000b91582c1e7d7835a05ec1f767a15b7a2d78",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "d04d15aaeb6a38e2712c7c76c22ecf1aea95902a0cdd947779f77b2cfdd6ea05",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "49a07e69f00deecc632787772de84910844662d6192e0e23c019d80f04a8dca4",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d451a062cb76b7ef7645fc4c3a7cbfa5c1f33ddd4afb04e81a08aa60974ba6c8",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e162c319062739dc7c0d18f35dc0174f4e857a295071127874a919c87b8aa499",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "3a768923914b5a24073a16b32bbbf14eb6c7f083cda32da649af46856446e3a4",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "ec83b76d78869cf95a8268ec9e2723cbb9e9354d76535fb6b479ed64d2f7940c",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "52b99b9cc8046f7e5cf9a9fb6382a4df4e35bab9ebe12bc5c7f482c9618fcf01",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9fa199ef2dd817b4d0b561d1827339ede6db0cf70870eaa475980c9073d60f37",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f717f13e879bc2a5942e8f7885435eecf02c770c616af97a231762a8cdb749f3",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "0867f52b48049a4b710a6e640e6fbea496f2fad28fcc421cbee7631e9e7d5f7a",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "172c64b3106b91c14b64dcaab5862d4ba34ee90c223bd2521920fa3958016c42",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "043385c7300395160feb2f92682d3f63730746e5b51b5080777d6df68091e759",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4ebffbd1b60cee390ebdd257716c7ae63365e55c88e3b15c94656ea984811e99",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "ae21f6a99660ca04de39418ad5eb3b39a7a3f0e138c2bb4808f4b731002975ee",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "e86ff508f9abfeb9bc523e3096c83bff6c2744fd2e61544e1b2d3bee3f0d4b2a",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a8dd45822837a6ff919b50a894d664d2d363b37ec0e4018ad0deae81fbabde72",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "e90243e6b620b10e688c96524915b8841ec21a2b8ea28d66a896927a6610e9f1",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "11f5f80020d71ca12555e9040b6c92f3b9b2e1be12d290809a57594b7b618040",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "c429a30cc29ecbf80d7fa3f725daddbcc103e80499874f60671e5d88b946e715",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "519d5c7341c60e8930cfd854ecb0716dc85ce2e3ad88d941e680b863342cc1c4",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "0bfe23efff32081c54a1e16d37804c07a6d54e015585af7fd7c2b416b7198812",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9b456e900fcecaf80028c90efa87df90f41c938d54b9764af896f092694c9985",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "01d35d3aaa7aa2e1d19453f9fbbde86045a58d66398a3db8cd43b32cf8c7f162",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1f65f151555aa3c141dfc17da5ba4186a620ec4cfab5b3dce3c2984804c1d177",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "6fc46f3b9dda4aa675305a2c37b6171f09b29af43f3b0664d161446639b0abeb",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "84753c50247777f915c1020b5a380daf30153633c3d92a9fa1d65f0ec2f76961",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "ad06c51a02032fa261d457ed80ae778a6767fd5c58851ad2981b78463da28946",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "f6cf6ec19cedc287563b4a4730f1fc793218e8f95e201cc9e09c62f82c0d4433",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "114187aa4fd68da65a97e012f58c24d2f3150e4794fc5f2f788720d173984702",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "fb92d2da21743ae8068e923d1d25945d13f386bb591f89809bc0f367dc382955",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "6d80b922a5176594bf7850106274280a5a066be37c2d9c2de114d4c837b73990",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "9c92f342addfd57052438baccccef23990fe333c0b570c7735b884e76d6e16cc",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "c57a59bf990fa571eaefaa524daefae4cfad4f48ee35f9754b30115d9f911166",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "0da2c851e90fa3cc1f3ff090e2d777ae136c35291a87f8c90b16784d92b37682",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9eec4c60621c159f4addc894c213d15c347b06761649c357e8d53d8631156bff",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "14efdb563e0f4a1e5a06a70f292ae0d877c873a8ae6d01ea499383f93f90f9ba",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "0980b3a8180e819ff93e4309dcbc9e6836b446e765b2434476a2f2cda8b90790",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "13bd5d36392129e3f508c86c6238356409a71664a8932afeb946d35c19bc6cf3",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e17b22cf27625d141c22e51d5bf9cd2f0b14df1dc910f8876baba9b87e544994",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "2fca9e47dd1e4a2c2f2c0989ef4639696f980b6da0c6c7210b2c633e61c44123",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "88df468243e2c3381ef1957099e28a5606e6174a304cc06f9103940604b5b08d",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "235a90b10fc0770c342a9334c7b0b1a85f72efd710da54133029b814398a9c1d",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e31bdb7a3a13818616edcaa4c6068e844fefb4a317462633c3aeff1d913a4315",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b74b2740756a96796c82d972470187f489dfd9eb7c50c1f3192c91abc6645993",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b29bd872de5e2827a7fd6b1fcd01bb5c488d0a35b55e95bf41bb10e0d993a353",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "c3107090fd94217945b96b2c5862d3c707fc66d50cf56709f7e7981ea031fee6",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "41e7b570a04502b2d1568718b40952543d70370e0b303c2bc22a8c3e0e055405",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f87269174b6da34862dd7c301595341fb1a9a8248dd9b86765bf1523127df8c4",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "c7708f183b28e7f4023a94ab8b114e5b38efd9bf7ae732674979faec77122617",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a40208d499eeaa689e5aff5023bc1c20559d11913538de9cc731ee3e7f65f058",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "87ffcbe42d663b136b9d204f7b95fab316ff352e1dbfda29b2fa1da7ef89862f",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "db6a5e0aeb29375c9b459064246b99c6fd42a17bb7b1079650222a5e2dbedd68",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "351f6f7a0424e78e99928365f2f457c64f143ee629a02e31c917f7d74e7181bc",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e1b8724ac65dbaebcacafc4928d21d32046da18cca660cde6232101c89b326d2",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "09f9869016e20d2c005b34a8eeaa3d0848c6528633ee05e1dfd86dc7dcf2c876",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a90921dfe88f19b20bd3118aa0654bad38131faab5c0d4e8410aaad148be2632",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "39a4765c6e67ff57d41be3b0197f7e07a8a34eee49fc6aa0813f236dd36ff4ea",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b9a6eb3752616e259304e3b147942abb44e9f853ad232ab5ee0385b8b896e564",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "210f2d52f26f64681cb6050463640e891d860a50616ab621c6cd57f284a3d54c",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "aaf07cdc001adc21af4c3c00241b470b6985710dc2e1c0720c1bac6e59dc513d",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4b43eda2b0d9a41c039e3df77fc54ef18a59d7c7528fe32ccb75d94eb9b46d77",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b5ce2ec99f8a525a3634f59322b23d2078f95acf97fa7d9b5faa8edc0fdf6c05",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f19303800326249f2cf8e017c32f8e360cba7346672adedb4feb65e63f52c088",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4dd590a30e3ecb1ed20a9112251a7ab133782e7260bd69a3b1643badd730d0d1",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e38d2b727cb9c98976c1dca8473b0449bdbef186888fabc748d5771d7ab95835",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "84327ec5185c031fe77f9b058bf662f9bc575ff4d132c6135c9fb05ab1b6edb5",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "982a873f16e19aa98ff23a06bf3756c8541c3de93e40b12323e4451c57d7adc9",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "10a94882c91af5e5775aac5384e3faa1251b61918c6bb680c05212cf6d132cab",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "c3d6c73df34f65faa694a79ecda60c88938cf34849693ad4fcf5f068e4c0a531",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e3064469ad32018545794b593b01361a5a111a7b00da7d8c6b93eb895fb14d65",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "fce1df94bb310592afeebcd98deff652dda45caf72703b1f2900ddf362f1ab1e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "3c2841c17f8d6160f68dd1ec65bed842d9e5f45147ebb257222459ad73ef89b3",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "46a8b28d6396e67f6eb7941beaaacd4cbe03dd7ac32906dbebb6f510b2d61c89",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "8791953d889847d87c69edf1ad83c5e1a6da20c91445f872452c59536a2a61c4",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "99e62084241987f7ebf13b383814f9c0390de81518f42a9bc15cc0a3c6f8ae11",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "385a6f4867cff009d33c9878259af468a5cc4e4d46ab51515f6a79a9eb3e1725",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "813908a0982d915c96bf90bb436fb6ac25cd092e2742b405531cebf4dd6e86ea",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "c2ce60b99321773aae346df2ada52db01a58b8aa5f6a4866ddcda1e33a8222a2",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "0f207e9a4411d7b73b31a43976eb25c189bd2cc3e002a1ea893af08132b404ff",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "1ad8002d1ae1da4c9a92a28d9a0bb57b13c5627ea17c0947431a48058da01736",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "91918efb584a07068875fa6bf21be4ef06b5fbdbb00eeb77a99760eb1d9d2126",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "5c881f2e7b027d5df3d8d97caaab1bb563c972fb9a5aa3c2523445ce51e3a729",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "50af34016f207f01e9c225dd257d267b88fe389ce7cf53aa713850a98b968db5",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "55e9eab67ec4cdacce839b296daf1c50ca37b6a7ba0c944d015af4da75100b81",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "50a7acf5ed4a0810af8b9c3d23c4df076a1fab67aee296ee3fb100ddf3b2928c",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "1a2742b9a3d1ee02d311e7f825113a38cb73e687353663be2d99f03bb3c89c27",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "4123e152893ba12255ee4c0aa46d42d516b71cf3e22446c67fd3c9d47d934d77",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "47dc6c790c51c48eb95dfc73c5297659423dbcbdfa252745d552bd3ecab1e292",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2181f0192e14b9decb2114875725ee0780baa44e38b023d462c9e19e478fca2d",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "945e3d22c91568e73edd04caae854a0542cc447b9820dcfa96732a0c85d498c4",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b67628caa427e19099115be6b62cb532fab9e07fced9806af7857efb167c0b54",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "071ea69ae9902e9cd591f916f8769aff5978dc88f77704103d0db83ca3b2ac27",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "307a6ee42341194c748fc8283b971510dc8ae4163e105f64d5486a5fef5727f3",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "932964afa8585599d8fd69ca37181262a01e6d485a0c8593d7d00a226b864a38",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a5bcffc32c78e034a51f2c7e3f1088d592c32710021e4bb49367b5d1fa95f238",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "2a01385094aa7a039cbb79f200a4952d6f275dcfb58fbe373b5096aa1f15438d",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1e54fa859853a15ae00cf6f70d1c05974f491cc33f7219e839190e79e833f929",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "79df4f5d3621f9e88a73bc31ab04bd83eb0dcc7fd9298b5cba0e4db6c5f1ebb1",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b51e97a22187de106d623d9fa3af5a947c7afc6e2b2719a63293cd86909c3de6",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "ebe2aa5a39e4fdb6b90f08eb13cbe12e1c48f9f6c221cf956a679e0e8090daec",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e248307f665b268ae955d9e606cd28d47674586fd711b6a566eafd8a1e6847af",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "1a986ea3748db94b22701421c61d8a7095d5fb1c4b5dc69206e0fe8bb7f09314",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "98dae688d512ea00cc65771d0f6449d141ce1e7e2a3cb9825e3bf04a8aaaa7c8",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "6bc023fede8fe39bf1264d44220b29d316bf1284dc0f08673c15a3390d2f9aa8",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "c195dc4612fd2f3941d0c9a1ae27d2cd61a89c81fd6f3146122e48429c72a6f5",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b81daa508f33611495ad580ad8329b8ca36879978d769696e42b3c04397ad2a0",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "9ea4875841491bf8f7966f64e31649bfc5327a46a044317f998e5b626223ee87",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "0042cc31ab5d3355cade05da1ce2899cc00ca4b8967aec096a16d97a99bb197e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "6baa3c6d8fe9ea8dd4810b04b9f567f1d9485557e01410a9b317ef007eb07f5c",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "5fd4c350206623c343647153050420b10ab60658454ed84a29664b6b377d1997",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "aeb4223a4783de428130e6950cee500344a4c8412de8254f196ff02c04e7d168",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "f9fec3e320f40c23cd867583236d2160579190464c986d96fc2cc746b1f6e3d1",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "19c3d8eaf67aa667fef187e57beaa8c0ed04e50af540731f6fe8f101b679ce1a",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "0499894abeab49d4b6bb03895749f31c86809b592a95fa471724a503d589ba48",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "6cb02954d35c021dce9864407c64036c2570e1f762793e7ed3b746c726b493da",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "8ad7d6091ace395a5a3e47e8e1b1d70e8d7e0b038a5c3cefbf3834dab348da86",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "2bd6b326527d2e422abcdee8e089a62de46a2929f30f34ca0ffe44d18760919d",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "a5ebaffea8f9a0cf9f03ff2851326d7d8e8ab392a180b23954bda678409043fa",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "0d21e717f71fcbcaa625c595991eeefd1ad800c8c002751c04dee0e42f1ca2a7",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "e28a16999d7de015a7ad7c60ce6a4c26f8798e398e72fb307c4e33cc18b1ee2b",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "194ff29c4bc8ce308155c64b46919314997e5937d25a6401d6a190d7e6266afa",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "70c360cd102f470d98d0861c5c9ecf326e3854f8752d92fdbe962e2bf4a05d6e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "6dbe4e743496c6a7626db3108ed22a75ee4c03e9424bfb5d6a8d434f5ca8aab2",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "2dca161119b31bfe7d4a6b04c34538620a75073af97e722bc9f568831ef33209",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "22059b521814fb79dad2608104c1a487acd38374b31dc2e70d9e801a0705f50c",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4df86c131665d388f0bba23de6012472cc55a757291610529f5da49732cb0654",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "7f840d418a03328ca1fcfe9980ea40d7decfc1e2b7018c12df19612a9c96345a",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "c09c04172d0bc3d178c7ce23dac3c43afa20996ee70a47760e44cca538cb359f",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "973efb7f5d5ecf978a3a76da2a2cb945c7884d72eccbf8a31fa0ece99fd93b2e",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "8f28e8adde0de2320663313412a10bd68862d6f67201b9c82d7e112640eb63e9",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "7afcb8b228b50fa21f5f3be60e166a462e3f0414d7da8576f6c3bdc07c7d05dd",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a5ef35b1e2b5c9b4108eac184ce3b3161743d5444bd1f24276df25ed297867b9",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "36bab807d2f8fd1b4e05ed277286807a1bc0c87cb4fe55a0e3930d1aff767d4c",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "7f41a0deda9482b575946f97ca828dfa8b9798e3247bf199968f4c33c1ef6fed",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "a4733f6eb00272a059b956a4981e53591bafae8e766f345dfeeccf1dfc4e74a8",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "bce82b3402709c04310c52308eb3685fa0ed4e5b9e84f9ffcb9762541554425f",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "943bcb896d37e27d8633e2f8200913224cc7bae3e00edab6715a8b23a012131d",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "d0839338892060faca7c87fd50393d831f84f615ade8ad1c6d635ca1c7cfbc45",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "c66177461cfe6432aebe5bb192b5f7551ea7bfcc88c77758fdf615fb5d3d6c8e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "93c4c005e5776e80a22b734ab8ab5894ce0e3965c29b0af90cb702d5ede0782a",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "b29a4db74c3d52b8cef303b50fe3f4ab0d46d2c25ee2dba177da7a6526b35e95",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "d6f796312f94f577159e87ac2870a5f78d2a92345e567871fb079dd1d11e0b4f",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "17c0dc3a7c84492255d146d0c1bf55b3a27c2ac0c5a2a9cdec160c8deef6b521",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "0e5291899245d8a165b4d721cd4ee7604d38601fda43b45b9a076c0a7c72b7a7",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "581b831cda27225c03ecf77b414d65e1e923c53738ae3e5522fc358fa2fc78c4",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "bbe1de1750b55dc7536850aa3458047beaf4058eadcdd219989dd029befa1ded",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "63fbccc6228a1a33f67804cd6386e78dadce06cba6585e40988d5675d32b3ea0",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "4df76a57016028d8dc04c94483ce74b2ef59d61601f96bfb3fec3622371fd3cc",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "a3a0ac847895b3b7f1924d75d849d69d36843f222aa00b87c69c8e6462d9f12c",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "dffb497f158923ba5c38551f79a1880fe3444a0897dd43dd06b0e7de957000ed",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "8a7a7549c4c3f1375dc7368107ed6fa0021c66cce5eb654f28923c8007b5613e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f9cc5eb866bb2b49970dfa5d3624ba8dada37557241365b812f8e68ad5aab2b5",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4665a24632e7175f103f23c363c3099c07e9f62c36f55bc781b440602c6d9f1c",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "f733fedf96edbf59fa7a98f8c4de6ad45a1cdccb818c2e505a35749f0fd4cb88",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "0fa88eb5092270287cab7e210ac336c7f8b90474163a23bc3a5143f40f80b5cf",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "524e06f7ea130451f5e23b78941c3909eaa4db045004f455b8456f04c017e53e",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "81ad486e457f6bc4bf56c8fd9c7778a67725f54ce2ca9f23ceb200a8d9c24c5e",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "8aebdb27a286a5495b70f85f80b7815edf50fb0c84ad585e5ed47a365746a68f",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "588b562ef04e9f6f1cf1eb01b4ce729715902d8be1392b1ec22d898eb110ba8f",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "2ce1d3d9aa61cba91f66468ff4edd4c7c963f68d2cacad5153b770ef87cab687",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e0e1398818912d2f9a977661ec37e64b2ac5f692432103fad7319bbbbfc61e01",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "0f375a4caff7dd540092302b4b32e05eff9120c77b7166de5ddd273fb2570a42",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "5983ffd9ef241fd03c2a8a8b743c7866b0b5591e26d770c5f42a279003289c55",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "06661510ef8a8d3408e87d045444421802a85fc6ba9eb12f4cecdad10fb0d191",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4bbdf53e54bca2592e66a25d49e1d7d305db2dc73349d8cd9fc8f777371c6709",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e0928af0f98c192b6f9e686e5a0b9fe057fa0679e493ed0c88ebf7960645ab6b",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "ec73ff70d90c6988f185f815cbeb48323f15ab09257605e17a1da7fd20aea612",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "013242d2b192e5da3d4d32c7416c3d01b353118c5aac7af23a8ab931819208b3",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "c57b7aa4807cbd59a92e58007c35b9fd59a77ce86cce1ccd933f0c2f5b16bce1",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "315c0ab6735f69df230bad46b52f0037167cb81fe473e7dcaf774ad13629d971",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "00e4f61d70d0b107995dc620fd161f7af6ca716eb9a15594c8d9047120000d0b",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "85b696e19811665a58c9552aa8846551c1241afd20aacbfaaabb5e62382225f8",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "c72a3396d79a87628b7e5f53e88faf1ab9b61ffdc43da1956b906dc659a9c146",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e066342f59150486be1e633eafcbd2939581990e781447b90c6ecd6ef219f5cd",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "1e49408e095c29326e7b06e2fd42fa66cc3baccb1d12c50920e790c2249f52ba",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "30eca922eead100e852712aa6f680062d0f9733e22dbb80ca045c2a078f353a1",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "12f3559016faa4fabfd988499a41952d30b8eea6b7b6fa795989ae72f3d4a0ff",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "ebf08b79121231d19b233869bd36fd25fbed01be9876a48c5d5b314270cd602b",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "fc01c1a256d8bc9c696978755ff57329e4b5084a708ef2e1b7719411d4f9c3a0",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "da428fd2ba986044bf0063538f4cfe565b193967f01fcff2ead69a4b1d36b5c9",
+    "schema_complexity": "medium",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "5f107eefad329684c5d019fb743e27f250d8e7be9dd7f169b9d527e8fbe96252",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "386321838ba95996b30a0b0fa27487ed5f36a2d92e4bca6e8432a3243946c72f",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4bada9550cc5b6b914b0e55622adfc31e61882f5827e0cb7f082576e75fb79c9",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "71f12f6dcd0d7cad717974dbb5fece35c72a71c1e0e50ec1aaa38fbeca1667f3",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e1e1c80914f14d6e2a1771b10dd6d3875e5f763437de0d20ebe31d47a49cab86",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "e994900442f559b67c5ac005c1c5dbadc57209a76e705e1fbaaac3095e03cd30",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "0c94e8bb0cbc4cc49077588f23565f5e1756076562d9b61fb8cecd562b83aca5",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4fb7c709f8f03a805a95dd8561932600b68ac68dce844b4e55a71cb41a7bf9f3",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "d4274e094032405dc4b5e8b38d2bde407c679cc5a0ed95574d794bbc11b0a1e8",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "685ddec2f7f2cb8ae259a56d107f22015cd5fc631086c35c906931817ad72da7",
+    "schema_complexity": "hard",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "7d2bc8691d06bffe2d9304c400fcd5422311724e4cf075d7a48cc1ffaaf81389",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "text",
+    "record_id": "dc8d715d1917ea026b52416bbc1ebe0d852434182c2c05761f06deaac1c68c08",
+    "schema_complexity": "hard",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "b7007bffdfb36ead90c268f19aef15b4b712f2cca79437023267755042b1fd2b",
+    "schema_complexity": "medium",
+    "question_difficulty": "easy"
+  },
+  {
+    "modality": "text",
+    "record_id": "ed3423531112977953f4056b767718f0075ffc62e71cf52369e444ad386c19a3",
+    "schema_complexity": "medium",
+    "question_difficulty": "medium"
+  },
+  {
+    "modality": "text",
+    "record_id": "4a492b71296b2ddfd9e85bf430f84424d5fe537a33dc37a28c714a876453228e",
+    "schema_complexity": "hard",
+    "question_difficulty": "hard"
+  },
+  {
+    "modality": "image",
+    "record_id": "aff928d70cfd87b5059fa7c3f6c7d448bf14965869528686a3260deb90bf1a26",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "6e460d793b87e8338ec61ec509a44fc6cce90cfc3b39957212c89a88b300b045",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "617e9fd7bebdd2accb7922f92d27e15b55aa8a2e963f07661608f95d38a145e5",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "33259c9b0a8b295e9a568b75d2fe87134c113b27faa71d479d30a077303ed59b",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "bdf7bc6a649438ee00e19275bba5d416a0a4e70d9a86317b26fa7e7239ae5449",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "b20ad66a324ba0a9abc647dabdc03fe517d0e1836ab8d360ca313f62ffc71a97",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "68023127f9912539bc6e31486d8bf88a35df4f555fcd08baa7134915a75e331b",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "76fc860ac888b2f367c4aa5e33280fa66046b2b79c3fac88a6230fa510cab2f4",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "12fde8f2c9b8f9959b76f3dc9f064b717b4316f6ee1f51524db624bb75caec91",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "e4067d642af3608120e34bc1a9fa7866c95f083d158977eedac3d79968f089e6",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "1e4cd44f08f59f7bc2f66e6a8857627771580cbcb5023b4c0ee40535c8b55c42",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "0b05ea669585af4cc0ec90525b914fb92609d1b19bbfd8727521977a4266b496",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "8975aa7a0413c4919d5267b8af31314fdbb616f3c16eec8618a4c3ccffec692f",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "df943b19c1155d548d35d873370bcdf13158773a1cdd970a82c04a4c7b4ad891",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "7372f9355454fa8ca7748023ad2f45c3a094dde5435732bc0d7186c2f61f0494",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "20c79d9bb2f872dd03dedc4768f24d512436f716b9f586e85a5fa072ef4162db",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "1347e55eec09dc085343a95b83855657d8dffa288464ae4486d2296a4dc174f7",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "c8e50cdd017497e7041981685f2c7d1c959ca0ff97a3437b66b5acf3c7d86c6f",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "c48e2df8a5f1834ab3f9c965f198c9b5eaea914313618cbfe0c2cdfd4f871faf",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "240b5cf67a7cb1d79f4bfc87643495e181a52332bb877d6cf6961a406c039a67",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "c5fa4597c9eeccf9ca27bbb23e79a27621891cdb4875e0882f9f43cb149660ba",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "c8979078563d4c111da1cfe4eceee924670fdf81b1ef0c033869bfddb058cdd3",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "95ed8231ac17530a8baedfa83d2070b000837ce45614d75fb4a58102f007c9e3",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "aed367bfbdb63e1a7c4246d14c5e40b9082d6e732ba3af8a2a172d26b2ee12e2",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "d9a3f0f4b3193c49a69d13718140ede3dd2f27bf0e87a8d112539bae1e914103",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "0bff563427828829dbdfef3fdfaf28b89b3818d73cd03bb91ce22868cd070ca7",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "401977daeb10249ad3be03324f1dbeeb1b5846a79c9e27db829919d46a6b2f24",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "d27ffbc0ab3061e97e052603e87224d1dfef4441630f894de6d14e745fbacd4d",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "a7b3dbe6fb105dd6f50e076a21347b5e9e76e466a57c67b90bbad1a6f760bf9f",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "d9f469009f45f494251eb3f41a88732e5a1f7201d0777674860f28b454b4aeb3",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "5afefaa3a7c4d9022400b66077270004f817175f35368a5e04231e6f3e51129a",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "7fd43a1f920b44e4c9813dc8e2c2de340b0ca02e03a8dc1bf65e47e9eca885ee",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "88c0e470273ed7c039137601626f778ae68c554a5dd6edc3e80f32d9f49b835a",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "e4281441b059332cfe5cd40520f9ea0e04c8842beec66c22c2acee6e0c4577b8",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "863105b26652b407586f5f07c46b5e64002fa9aa967aad33e60db758de90797e",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "7377710302d1f76bcd4671a8bc0686ef730f581599c64a46b777a7f4d2648087",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "104a3f7aba31277a6ad6b74c6d7b044d997f1b440fb640ada1953c1a09214df4",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "25798b3141fa9b5f8fc4f78ef81811305befe90b85b4b3a8386a35daf949a40d",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "766fa50fe673da3780875375b65e72e141425239c988001e52ef71c5f685dfee",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "0b542d23156d940183c694be381abf3a7b4c45d56a0e71fbb804ab1e3c5f4a1a",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "e01a69e6620c61340ca07b556da3354d3b8fc085050a186512f0b752e98eec0f",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "de4767e51dd4d6a6cae5e759ad1210abf57857f5118fb238f6bb8359f38416e3",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "0aabd7fdfdf9814839ef9162afc35e19ba46c214b63e20c2a019118f45287179",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "a052d1a4554028dac3eb7807ca747583d2d213503230934f0b8c77dd0ef48e01",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "65b5cb58a3f8c9dd9ba6411da817b4fb20176db4ac95bf4445081e1abf70687d",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "f93d8db2f2449cf7370a4ab27c3ec420f2b40cdecab37e660812ec84e9c5cd19",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "3c0ad21669f9a21378920d8bf5ebfb5187e72967894e634ae214a71220eff512",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "26369721bf0f61e49a99f401255ffde787442bdebbfe5bcb18d10b7176596415",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "8e8749be5060615e617017376d9eb760ded9909dfe09533eb3ff73c0fdb67eeb",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "5b9d17e701e90e1a288c3e97c0cb1d25470bb7fe457cec87efb343ffd94a6048",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "6806e89b319aaa7ceb211c63cdeca173b0f23f5417f29161844db528dfe629a9",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "8788343a6dd3db1597e86b1393f084a7e1e2d9b8769732d6dfa7f63087f2f9b1",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "3903b28a4e83db3087db2047a564ed489b39179052e87e3ba3c0150280577172",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "7e0ee33119ff47e56382d0d0a78a67ef0393179b4de65a35d70c43c8deb9a8e7",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "2abe6dd25c0b23a32dee024e01d631fc40e993680d151fbc64ff4c2d9c354d8d",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "adb9a2b755fb6702a2e19b7a0f00dbb611b2a873439f1e406ef1f72bcbe5d860",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "9eeff93156e08ed4c95692d9c9f29d9500bebef600a4a138154f655146157b68",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "7eb29a39c6185abd5f0c9eb86bebaea20d5cd52873549ab11ca806f089eda55b",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "fb9e4e258b6e90fd61cf83ce49ab8286e2917ac2e82e40dee34e14785ebe8d47",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "57796e264488dd1da9b95fd6f9e779d558c2d43324a10acbf380360fb211f275",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "473f9683dee49a5fba1e962e40f852e0722ea445de6d4615856d9e003e94e17b",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "5c98d6b5ba154e14742116ce9dfa289d085776f0a35c28132f89347683a15273",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "1add5a6e70db9fa76bcd2853ced2bf2cdc11b20e3262562c9e5d06e8700ecf45",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "269a6c12dca52acf69d27ad30ef132931d90b0b34bb5846b30f385c0bbe8c74a",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "b5ae1409b951d73e34556f4f368373886a1da060dd6c20112927e40fce2b3d0b",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "31ec27a6be27288ac28c6cb21c7ecc5c47c51d0bb7b55245f30337b7abe2c343",
+    "schema_complexity": "hard",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "70e8c0b968bb31dd56a7fb9001100b76b79e1220d2ce97f5d23fbfa18a53fd55",
+    "schema_complexity": "medium",
+    "source_category": "headers_footers"
+  },
+  {
+    "modality": "image",
+    "record_id": "74645a16a2477ea29d58a8145cf630b3f776d5f7ba5ecf8fcdc4d0b65bbd1b3e",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "db0f6120363e3a22f2cd4d38d4d18f665b73fb94a698b82b823788b4afc2bdc6",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "76b08a7882682e75d80371b474e32c3096e7e8ac3f6df93ae88e519d5818a1d6",
+    "schema_complexity": "medium",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "04c63a444d400292cf0c3a57f98b3af1696542a9e41c8d175195f7cfdd5e9082",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "2a78e7d06042551e839349d2a285e7f5f2adad758a7ca14b47ae36a1ac0cbeb0",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "21692ab71388fde994df3156ddca261fbe52fc2e7c112918684a28655ffeb89c",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "6e36f3a27d18b99e1ae2a31a02501b73af519b0ac18bbcf223a62f5a371f631d",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "73415e049d1de3ed794defd1e2de542037424e23cfaa91687a996cfe14af4d7f",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "eea8069ab639df15de90e329972b302b0f154c70b2a432bc7c661b6511798d92",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "3e15decceeb44d59c3a91a9c268c88a81f5dff0947ec326e780d32a56a598804",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "c194f665e9c2213870212845cf5c2eaa9223db490ec32a736ea7577fcdb0bbe8",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "07b3a9b2f5cef847f4c8688bd181a2fb9326f8efec1df8b4a9e65cea7075ef4a",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "287be59494802860da6b1e5a5ff1055cfc2dee66af126c7ff15931d7029372f4",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "11a2dd3bd6ec1f369b06a87a892317d78f0270bc677b809f75938a7d31f28125",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "d299122bbe8ec3c16ce3ebad566078f306372579b88caa34bcaabed896a1bed0",
+    "schema_complexity": "medium",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "dc831a88c5c756c58f828bb8ccf361fe587c6b49fe4add6acb22de1e12d2c176",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "8ff40ed013260b83b0758cc87a8d61047d27cc167d8c88691c1a1e519030069d",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "95ccfb991a99384295df18b6c9368093ecfa6a977b5727b69555976266dc93f7",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "f047537a50884fde27c1e61a11bb552e5b9b29752e3753425c74340365129e19",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "d16a9d7207074b19786212c35dbd8c8000f1615ab20c42c03048e68a0b95f3ed",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "7fd6fe3d23179df1425aeabe3bd8c62e536514564a41f12a697cc6c77e453b84",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "95f192cba8967365074221cc4d3fcea727d70133c299f9d7c9fefe09ba016628",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "449dc07d40b0200b9bef289d28a1cca7d03a4534c9db5a78f00524c20fb5f67d",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "bc104a18351df076ceff842b989ea0bb815890ed803f08089f8f1055448ff8d4",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "8ab63e8d969ed02e9a8f696f85e2cdd81fe52a35bed0d5fc8c4b84efd117c79a",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "5a777916debfd39a0cb8de3846201af96e77b6bef0b68a84f4d9c44829f4c3f8",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "3dd36dcfbb39cfc209c0dbd78902f91ca22768360be03ea4a703b905961efe6f",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "53609b4af69dd8858fa3498a82f967993551986b28ee4072d50ad201d5d7c239",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "841dded9d1ef8d1419fd36af7f7c42f10bf6cd6d3d9d166b33c7cdd4dd758250",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "7a450d972661efa1cbf720b181684095328e0519c768dc960a5e8e934f59d9b4",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "83a61a73df2aef133c531bb9a29316d87bb3803c985621aefc099487567ac410",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "cf230945f85816a6af673d25c8588566c53240e474faf1e62b5e2d77fd7363e2",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "d013e8a75854fe51e3f242cdd46253cf2336eb39fbff782d6501cdbcd115e276",
+    "schema_complexity": "hard",
+    "source_category": "tables"
+  },
+  {
+    "modality": "image",
+    "record_id": "caab9a56531571f9aff970571500b062383fc0c7df8fc6c010983824a9a91b6f",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "e3cda48ce036bdb05d9652726e7f47c987c0dbb782fc83b699b17bb58de51b49",
+    "schema_complexity": "medium",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "3205825608e4571b869649c0bad9575d0dbac569cad59a5c9a85318b1a7f3459",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "7369f3e0339a31d8f4eded40fab9146b2996daa726705698c37b3318d721748a",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "79b97241533424f566c2aa92685bec651680a840b9a011af305f6e0d7e446fe9",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "3550c901351cc997dca18f53c0f400d41823415ebeed085b0c44bf57a764ee78",
+    "schema_complexity": "medium",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "7594fde33e20ac79f1f24a675ed0c29b82911c689c9395795c3020255252cf29",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "6129f30aa0ad5d663824d0bd3a109d4ae3aa92845d1178d48986d974d26bc3ef",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "494ac3d2792af80846df2e903dc66a42f3235dfe02146361ddaf643c8f1f463c",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "7465fc0b8a85debd84ada2e7b28bdf26e6933963200e38248d60d8bab4fe116e",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "c2bf966700a957273b021d3073acef14203d26d7d7f682077fabdfe549821f57",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "8fba5badf35a27c05ac4a4fa6ca3d08bc14bd925c0ed9e90bbf50ea974ef70d5",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "fe780934d5150987c55f4bcb29f0871c4d59a03b2f580d56538d2bed20a8af3e",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "5aaf5579b7213b890971b512538d5b327d7dbe7131b9262615a72999c1f96feb",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "bed40c3c089b7ff7cca39c342e7f1c968cb95ae0595fe1604b51d3125b65fe24",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "4e384a094d3c0c54ab23aea9b2b6b03bc77674a92c828c710a586d698dc9a562",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "10431d740e287e4ea4a116ca4e99dce0bc492285dac703be71342ee1f63c6e66",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "5b977738c636e30749c8966ea9b829f9b978a60acdf71559437a7ca7b4a190c4",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "6b6c4a7175def304b018718b9f401b46610764bfc8c0766c4977f63cbbb5fb10",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "64d18cf616f0c088f2cf1efa370e0049192c6a5f4e73092d2c50ee9aab219c78",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "c2c569f097b3352c837123a04d24f4977053dd2bdadad79589676c41f43b077a",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "f4545627750e508a01e3e4ef72d80ead9fa8e9a74de27abd04d4754d45810c9c",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "ce2a1d0c7172db9b445bbc299f11f44dbfd142b999cf6ccb8de9a150da66540d",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "afd56f82b4649c967f5d72f338766ae2caf24a4883b65edc72182cd014e5f895",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "a3c70a5ba3344ae06e60d4d4f3581e7b875e19bd0b437ede2476716f14dc387e",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "5262c46d1551d104fb69dadb9010c9806625715dac6c06b2c4c52b7f2e0a5956",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "c75211a2da0ff1045e8db028eab6a19bc4c4178c1f6dda80f954f0875f69a57b",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "f3218ab703890a43c7a903dc797b2635db29d3fdde5b4dc52b5c5388e6ecaac9",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "db6d2a6beeacd2ac3fdf599ecd20f47d6b4e14161668da27300985256b6f0a29",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "be035912445b12416e2a26d97d3bab1b9b16c815e2afffc3a61a4cbbc94549e3",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "e720d01eeffd0e2fd90d816a581a0c8b85ff49384cb17436988c71d372b3cf52",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "b9a38d83aafed075d4e9ee3e8009c79f10ac485300722586699670480570091e",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "206ea8932e5e1ead2707e46bc26154a780c0b19753838cbc19f0f351d69618ff",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "5359faca3384b19714535580c5433295defc96e2ef15856e79875f3c67b1e110",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "39776e08b0b29fd20d372cc5f3955c623be88634e0f3ef8ed586343772078ab8",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "876d4c39ff515f4287fb57532dd2c206009c48cb1597e3eeeaa010119b4fb95b",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "fadd82b8ffe0d7a2361e73daaa8429f5fe1c59a64e85b4147bc396dc5ad232c1",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "f1317aba5bf451bc58a5b05c6a5998db86026751363d04084a963b249f73f1ed",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "aff14a988827720a006447db1c6df2d9637a1c8a3f33e5d5fe2594374437de87",
+    "schema_complexity": "medium",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "7f1b7e04168db33706a9e21e182e3af4c9519b91159a05574490f92a56e018ef",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "8f452764ec798476bd425e6b144fcbaf06ec883c2064050505a1f0350f6d2df6",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "b82c539b5e0b9e5936ad95a79749433dd255f95ca9bf863748355399918a5131",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "9c9bebd28edb65acee518cfd567437b875400f1dfcbfe531adf95a86089dd814",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "73338cc2b372caba1b20fcd06b025a01c91f8db942187e7eb772a38e90dec6ac",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "56a8989828fba11f9f5cd13c2769c243eaaec5514e49caa788f6ba73346eb4e4",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "eb42ae460c032ec050a81676a88bc1d770c4fe9a942540d16d274e382e38b270",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "fd56be90990d330f19cbdc8b9e4f8fe1e5f01760c3637780a88e54715d63d597",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "834ac4ea3db2c02a504a1fb3c5605cba4b1b4e4d34a6599ab8c65c3d16d1571b",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "f26226213193e0ed6f74e28a1d841ca8ad06ddde8e9ebaf3fdca135d83bb2c96",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "6f8b027c96a48a6ec0e5e153ec3cf0b187ec104c8b1bdba2d832b985deaf3a46",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "2a947c54d8dfd6bd6ef56e13b3eccd2690fc6481c9b1b01ad18f0b6d9c3a6c4d",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "86cc739bbb5e8c58165ec4b745c00b08bdda30863fc6fafac3358e70fa5db33b",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "6d038458d5f2907e0954f337df3e72995a313e33aba9af9a89975f796ace1f1a",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "77092f6f514141abd9def032d668f55900d2d66bab5b8261473b5574f6f7889d",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "3320499d72149620adb3a04ca654901bf24dc7dd111c6573d5958720a1996936",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "e02f3b771f727b0d7c4692785dbb33577a94eb509ecc307855d806e1f6fdd425",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "516d6ed0a11fec5493fb4b66c6c02ee5cddb17aecb0b3d8ecbd7fd098843f14c",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "2c8602e45b583a6f4abfef48a8a166f4955f8e62b14e0903440adf7129fea1e2",
+    "schema_complexity": "medium",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "ea4b5764e4f204a8e96d44930c0fd368b35e629e990e70f3652ccffaa1731efa",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "fbf677492641b4a866573f28a1f3e3cf0315d947e21bdd5e29744a2e33df1b70",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "18ec5599dd9903d34b7f758673e317c658f4a6488c298bcb871c0c91f75ddac9",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "cec80e996fc47ff6ea609780ba655e6ba3b2a8870cefdbde24f35499d15e25c8",
+    "schema_complexity": "hard",
+    "source_category": "multi_column"
+  },
+  {
+    "modality": "image",
+    "record_id": "4ef80125110d13dd7d566042c781d135d906a88d2b370c2642675be53994962a",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "c93289b0812e074e4f85af27a5fc3b4c657c3170f442b53ea863cd415c5126b4",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "de8d58e432c5784defab85d634e992d74ee0b681981b9b27daf48f9cdf9505e1",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "0935fefc8846013a3d41150d1740fd617d50fc66f2c1fe45bf6de6adcca889d1",
+    "schema_complexity": "medium",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "330e5f4f1020f6c1fbc75825bfb5b8a7b111caa7a5d6afab029e073ba6a4e8f6",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "86b2d3cb61036c18ef1660577638b7329c996f41ed05f495272769cac5d13403",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "c178fc78e1e149d61583d65f4d301eb5e1c2ebf70c0c56b843502b973a0d0039",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "687f6631782a402a135f12566d928f3862b96015e76b5e1663e2f221ec428dad",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "ef7163f0ae2883086426d82f7e0df83edbf82ec9a1f875f9d2169865785bb450",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "13ad164a48f3eea515910adcb2fa330c44c0d91a368c08746d21d6acdafbf99d",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "c9fe3620673bef00f82283ea9784695da5c437ac885c857a5236066500649cb3",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "0d53fce3b636132b2040c82eca331111cd3ba98e6a5fd317b86fc6ac153d6bb3",
+    "schema_complexity": "medium",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "b49cb9ed5bac2299d9c2e406c3ea7406d19cad38352f7ac00843f17da00f2063",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "5fb95dacada504102c87f4adacd89bcfa00a125de7ffc92f8e2c889e6added43",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "bd880b259d94775e8bee4003b01d1c159ffcecdd507e4a239936e94542419031",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "00161630f3ded5d97379719f5640d0e1bb080a996d79b7e42d4f7244f90f33fc",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "bc10899e3dcd9407de2f6631de2d584848fa3a84e1a111ec3a0e30606c688150",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "d322787de32de2a37137d6ec787c3ea99043e6c22385b637006a3f282422e014",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "9218a31bdef6ac3d56e7d1997d63b9fb4ddfd279b2145c3c37333b39d800198b",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "c0363314f8e43bf72d61d18d508233da2fd6af90921cc9c146f5641c00724663",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "432a45d2967d19e3f5dbf918dbed5f0d70ac42d994f4b6439e31703c615256d0",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "9480567ffd5d70fe1a751797e375fd53aab4669e97f316c63d15bce5c5fde839",
+    "schema_complexity": "hard",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "dbfc304db6856992863f49c837686c3e5026401e093de9909adffca677273ab6",
+    "schema_complexity": "medium",
+    "source_category": "old_scans"
+  },
+  {
+    "modality": "image",
+    "record_id": "f272b3af95835a251b5b4b42afd60c58e2b18d3fa298518d1a5f63da3d2ff731",
+    "schema_complexity": "medium",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "55ff0a94715d03d4d549a892aa02df960dafb29e9107049187f11aa3ce60d3c6",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "f8f223df5430185118e9c34e3355001ad40b6ac4a23bf12e6ef08e4a35e17867",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "9cf3265cd77fcab927d8d40d716ba8d3734e2bd2ffd78a88971c243956e58d08",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "6b89b8be846e7e8b7a96b4e28f00d28c7760ad4b3d7e0371e3d7652dc834c8de",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "d7fd1a85404044306b36ca39401a43485210a2a5a857acd040ef720ee2e27558",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "f8ea35fd97e114b034854f5e8d774d6f7ee6fcab935c6b324580fee12013e113",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "5a4b3409268394685994739fca505baabfcf58293af7126a647bbc0eb936688a",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "6530fdef747102d1ce51df628fbf312f930a128f7d5711e7a4d59e1bbcbb3f75",
+    "schema_complexity": "medium",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "4ac0867ea73ea3f5f575d8df9b3f7b9d11e4a0256d111fb5b628d1b9d5fca1ca",
+    "schema_complexity": "hard",
+    "source_category": "arxiv_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "65744903a865cb5e844923ff04fbced6a989f76ee3ceb09bd42235272da2d0bb",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "d74ec5b4a7bfbf4b6fc1126310f6e0d156b18a792693e93dc042855cd3e8040d",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "60688cacd6a8a1f61345c612ab7abf01f17b561a5c8c64f6e397e97b41dede01",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "cf4f4a31cf82dda95144477df70ba355f75cf95a5a4e75e8653a6d977bbc687e",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "7b72842d7a7f4adbdd490711ffd52c84a3c5b71e2b384909d7b60798dd191f67",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "5e2edd4dd01818f6546b7e86a5efadd9adc221a1f0b5511f4f2fe60526d357af",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "221b64a237e3c456566bfec2a2d50c12df313bcaacb7c2ccbecb6d6768ff75b3",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "bb386ae858a519c307841bde29d36b4b57b45704051223770f13947e31df4e20",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "cb353154da324a257f7a59c05b8dca8632d24124e9ba025c3b8cb03543b395c4",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "5416da567af969b94406de7a682a1d83b19c410911cb6e308ba7d332751ccf17",
+    "schema_complexity": "hard",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "f4862cd591775ab5396a28a707dae1c23c6182317a419947daa3528d9f50e4e5",
+    "schema_complexity": "medium",
+    "source_category": "long_tiny_text"
+  },
+  {
+    "modality": "image",
+    "record_id": "7aa31f8ff9052b41dbb12268af4ecea36e19a823afadc34e1de15c3eb8c249c7",
+    "schema_complexity": "hard",
+    "source_category": "old_scans_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "e139084ef06befa4845a172a34510179fdf7854356347925060df3be8005c078",
+    "schema_complexity": "hard",
+    "source_category": "old_scans_math"
+  },
+  {
+    "modality": "image",
+    "record_id": "659b4ac06050cb83c048a86a49bf0b79e597297d2aff9ac5dad1347914db4da4",
+    "schema_complexity": "hard",
+    "source_category": "old_scans_math"
+  },
+  {
+    "modality": "audio",
+    "record_id": "297b875b111e576e4dd492f9a71c5531a925c9c580687087db3b2233591ea320",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "624656a6384937f4956c0af259f7d6f8ed7239efb7cfc616a32292198cf51ea0",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "97773699b2a4baa19d73bd797dcc4731003e164daade22667a61d0d64cf0d71d",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "4d1dac996d668f50f6fa151a5f0b2004effa024876e0ef488b96b4e961562aaf",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "66bcbb32dd6e3871024e0d2bc1aac3b9e78240776ab5de535a2d408941b67bea",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "08ae184cfe3005f9d80552b790594cb5356fdfd2780e82199ff9d045a0def1c2",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "0aa93e6273d7aa90891bbdc6fafca8529c41e073504bde1f6863d94ea39c4041",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "5b6676bfa295838f73501aaf33d6292784229ddd9452b95188760fa07b1ff998",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "0bb48a1e55511dff413dcd30aff5dc0eb7ae23c02629c206b8893cc4a4391287",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "f77b69a48432637af948ad6362613e7fc7d4510c3a3798508f206fe7d3af4401",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "d17c6e0367114f8f845f269d0b8343af8df09627ce76efc4d16db15c3aed9740",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "a0ca43dfcbc85a7ff8fef0805e6070377860d043b4ef443ea31f8053a049bc63",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "b8852d33aa4e52359008854b66265548cd11adce975039ee5d0c4ad6643c6efb",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "bb61038054c243842a623a99266cb3a8beda18ac820ccbf16d75c3dd2ba8918a",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "f6c8cc563bfaa33d8e440d54336965f5e82188028fa1e1ded0d475f9dc9bc636",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "8421f6e7ff85498b897a92090eee470e6b5154883dd7827d42681052ca7ac018",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "bd483e9e1f2c3b8e7758d426d45af672c443d20d2c3902a5c172f9763912e5fa",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "fb1f33cd107570aa97dc6af96b39d1a6360c7f9d87b8b1afc6f0cc96436c49b4",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "9248d2f4f4c6e836615ef06a571f5337b6d92e69964e8c7e47bdb69bd5cf050a",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "435d83640de2b111f314218ffa1a61c035ca7bb070f808647b524c57ae2b3df1",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "999134fc698556f7f3c1155ba58836db00063dfeb726a51140c7baf786670bc6",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "50222deb9a6f84fec8cf061910312b7d6e4ed546aa44fd672e6b464de7823f0b",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "8988ac052bbb8982faa28aab68fa115d76cd7469ea6d68fd19ad5ea707f70493",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "61d2b0a4792c839749c441e8b4df609b0a8d7dc0d2e15f5baa652ce457213b3c",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "1f0bfb04e1d8dbecc1ad373ec99787ff20d9f39ac1c50dc15436844cfd635590",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "9300b7b37aedfc2ce044c5854a8da3c2521f116d57988ae62fb87027e60cd2c8",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "c8840fd925f95d14ea3988896a936d58de05c75dd1de6a011a20e8a4fdffda70",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "30ffdb10aa92b6bd202ae2b4781945ce3a0d72e4faf9806562574dff0d730b1e",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "1eeb29c0935a6b1e3d0327a54663af883a7aaa8434382c261270a38d4b862980",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "dc14080525cc6cb3e13c4afa718a66448074ab2409f441187186bc63a25ad06f",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "5c767d865b2c2395bce90a3e2c1d8c56ca7910ea1c528c90073b0618fb9b108e",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "ac1c5c70363e81b57d844b94a95fdb2d2ca1f383663dfcfbeb585983719c1b3a",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "8d005d8698ea03bc87c9e21c3144c40e1b201d676c4d81e5f72f7b9674f6f206",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "b39914265c1d02d240ddc331ce9f65ab4a28cb16ff29258228aa72ed72639d4a",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "1a87d537d6bcae4e78cfd3b2d2736437ac8856a233f6b6a7c6e346d23d20a0b6",
+    "schema_complexity": "medium"
+  },
+  {
+    "modality": "audio",
+    "record_id": "a611185225a983330f235a3e20707c259f24d2b3c73af39526f1182ad91b62e0",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "06b2d2d7cd524e5e75524dea6bd1345cf425aa1fad6f9c9d353bbfa0a4c4e02f",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "9fd60e0b295ef2df685ecf2c46719ea099a0f00b7a5a13f9295082112dd6f0bc",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "6f64728e301b198407db19985a3ac4c0b30b281787112bb6e8597d0740edb886",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "f262e8413239b8b891f48115b079c6ce92214997bffb3815888b56360c1967e4",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "987f1aac20cffa569d9678e17cf04caaadcbd078d4e0cebc44d98a1e786ce882",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "80a5c3aa859bda24562e195cd85fa4c3e6c5d0861bbf566f8b0550b7b61969ce",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "8996345f65b4a87883e7a7adb5f9f7a56c56f5c433187d72c8203d433b4558e1",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "257ecd22164a57e5e9d5644cbff045f8deda757c9c7cb41ef04a61908de603c7",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "694d5d419fa656d004e4f07e54fcddfc1e09ab4a5d03882b53294ef57fee52cc",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "f7bef97fd60e4b4510e01c230061060884b32d382dedc1e2a589a623f3800887",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "ae837f402d0bcd4358960bfe39bdfeca0097dae402eebaec47573dcbad97d7ce",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "b778001d0ea1f8d0adc6c532d14637341881444443eda94de20fb15a76eba342",
+    "schema_complexity": "medium"
+  },
+  {
+    "modality": "audio",
+    "record_id": "81c6349d561ad594b03bacf6e31ba323f9b927eaaca00e5d076d16ef87597d4d",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "582b273cfd2f8c719cf90f86e86fa072c221fb351ad9ae28b6472e0c124c979d",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "5a36f554ca11fc5089fcb47d12bcf7fd111bbc08926ea333c7f8f0db12960ae8",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "14ac31cf6e5995fc82f20deeffce68b18b8a2df54ab2e7a237064a7f9cb0f797",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "7c2606a293bb338f8c421458d587b9e19e665eb8b402ef3e74667429d19d0b29",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "ce268ada3b8b9f578059895fa09ccf1ebceac895bd9c969340fac818745521b4",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "e883f6412a0fab51fa32b66f9eae4d93ab60810cb27f6be66a679dadb9b554e2",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "fb65127593225de536df6eb9c1265ec4d978027626248f3b67b8bafa285f20f7",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "ed7e4d1c5b496f26b2ff331639ceab7f358b80360b73101cafa1807200876a03",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "b48af6550cd9ef70bfbd1fbf48042e302fd8dda03569a326af9a0cbf986fc948",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "1f5247074a27a714aaff734f7fb5d75b5807a7196ecf879196743d6d1e27d64f",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "4cf03806cf6216f0b1351581ae5639bf8f9c515ff15886462792afc061ba737c",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "bc1b3c3a9bac6ce4764df9942dda20a0bedfe20175854a28c1998f0d3b393d91",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "6549dbe4c88479cd4c24e65fba25e60cb5d62173fcdb139d50d1b738296eb867",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "2c5702d16d9377df79cce7225629d2b0545f04714f08b5a7f7cd3d3f77c65a09",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "bdc45a9d8e53cc0ed5f290fbff42ed383b0f13067d0a76b11d9918447d5ea419",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "9cb0cd5d1b992d79a1b4438d4a67ee85ed1731300daadd9a17168ffba1d4ea05",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "7dba0df96ce3e87257d464cf19e63aef67d236d33c7d027b0c3628601ac96fcf",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "65d48373bc8c63bf02846de008ed2765cbae882c1d916c723e64d1a96bf78e02",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "705362371f4dc603015b8280e4348bf18748db1b649aedcfd912fed502c3561c",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "891059a82da54624bfba47a2b7f55eb67593022d9d256ffdd86cd692f40efb57",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "fc8361c65ac6dd2bbbc46c782b80757e84a57faff6f21d680f04d04b4319e2ab",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "cd3d59b89c7a11600ace313d880ff94079e0a985c390de09540576a243ed01ef",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "e3c174122a77b4ce144ec2090c9e9e6b43063239658916eed07d7148dd243e12",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "84623bb08b612238cb309dc9264ccaf9f846d4696a1de19717583249c6aed68c",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "ae00e9e6c72305d07fa579805f84fac1974f0190ff64d5f7f1ae508537da769b",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "69a535e5c42be5d1e21593f8c4e6f7b3a8aa360531b4efe5a9dee630e5620c0c",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "4d166c527446932e5efe24f9754aa2fe81f383e687aee9e3a7347ec8a3f4dcd5",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "b28d96f79dbef594474b24b8f9c508f8f12fd32b496c7a6efc9a900d880eb96d",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "9b80a77c2762472a3ba9673f9942061cb24c4acec4fa91275dbe549a9155ba14",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "1f43c60357c43adcd4687489025943d86ec13626c63904f366d2aab4c278eaa6",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "0405cba7938929ffbc572b1ebe4155e734be9e0a1a934e5823ad51c9b0a297fc",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "94b2990a25cf86e72bcc83f36a571c006777489a61f641a852c183d3c2abbebd",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "165628cd2380af2f2653e440f6005ac7965d1c8540ca9a3b5ac0ad730e09b306",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "7c61577c4d3e1fd361e705098710ef4f846976a4971307bf431f935b88f01d0e",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "5873af8e1da31fbc2c91f5786cc3d1bda371729aa09602ab2b11478fb9c4dc7a",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "e755a8f60b05ed0154566f60e1a15713fbe9e336ebd47db71134fcf7943f30fd",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "67808f19b43347cbe34285b4a37ec854b2a9789eabe30d8b9e5120bee2324f58",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "c1984c995d2e5f3f68770c0aa8d8ef6937070b112f87daf251622e51ef513358",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "17f78ad5544445571386ba75993257e97544fb46b2ac157d1bbfbc777c6f1a12",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "8895821ef478fc465b23cc24d58ccd3dac868abf9310899e37e93317abae110b",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "a779a58af46b5b0145c48af0ca41d222742334218e237d1df0f192ebb8bd9681",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "267fde8854ea287393af3aa05ae9e6486c3af228111a34d6ca38d47c918a1bb6",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "89c98ebe5fe9449d00f66dae1bc855fe56b9812b1d3a9c7a77ac152cef647cf8",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "93b2f43e44166c44a130d508f01d19fd740e16de1b1bd519e2d6b4edbe4a1138",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "6c2ea632b3e355b59a33189de2817299419984742b0ac448f621e294ecf03477",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "6e296edb4f1753227102ead9e82fe3c1d7d038e2fd04e23c902818a6a5e58b41",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "6d42ddeb031e2921762cbe9efbc80ec71821cc3d158afc27105e3c9516c8d48e",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "392d1354b111235f5dd047156d1d3f25b19e1d6b19990ee4bf8353e963b57148",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "e292f6ea5142a5c0218bfa3819b68a0230bea5a4b4c2e2ab7eb65500bcaf166c",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "53aecf4cd18127b9e4d70fb16baa6306661214f4ee3f9ab3db59c8a0c12b7014",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "4418d6a35e92a45de74d5b917c7b4272e402a5eca061479fe8c43bb135b0c16c",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "60494c2121f51567a5e9cb82121e0a913a6bab8ed50113bfddd52c4a6fa99f90",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "1bb53eacdf1c557445a8bcc72a619179d0c0a1e57eb069d07a32c96a160f38d3",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "f7635132415f552fa74fde2de48ea86e1e6bda0511a53e67849629f8ccdd973a",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "6b949693826634e2153b6a8ef8e8406ed7a4c1c0381e9fe99657d8f9f32e5713",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "411fedab12c45bfb1e2dfdeb448a3f039d8124623718dcefdb3555a2f5449068",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "9f21e6ed9405ef4758457f36bb6ad113dd6f88c65c419d561269d9897d3011de",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "a2e89a0ddfefb112fa438acc3b7679b10c33686f29540adba5f67d22cd81d0af",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "0d857b1888646f3c452015bf5c69a1c79adcab0bcd8e4a42cecf0504cbb57741",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "463b6728adf182af523cc7f4c162c304a905296aba4de4379048db2dd98ecd49",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "8b95fec7fcde9a8ac39251c8b897aa47433b1dce6b9aee02d9d63ab059903987",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "af0bbdf8096433cbf32e28593c37f2f7c10cbb5c3b6d3229e7175ff036edbf58",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "1864f88a99c9be35a48712408792e57f2c5695a26e749e346096a614510429a7",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "ebd39f6f734284ccfebb17a13595d29a764ed4a7dbdd98b897ce2d0247a8fa9f",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "067769d0c85f54cc9f3b4574ee84ee1185858f0a245d052623a04a6f6c50e935",
+    "schema_complexity": "hard"
+  },
+  {
+    "modality": "audio",
+    "record_id": "c404e13792fd4c4502eafd7be25b464b5313f3bbfe6229f618a5e7f0f508d8bd",
+    "schema_complexity": "hard"
+  }
+]

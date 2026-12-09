@@ -1,0 +1,78 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "run_name": "smoke-base-08b",
+  "best_dir": "/checkpoints/smoke-base-08b/best",
+  "smoke": true,
+  "train_examples": 32,
+  "train_truncated": 2,
+  "max_train_tokens": 24561,
+  "train_wall_s": 459.5,
+  "train_loss": 0.07040010709315539,
+  "best_metric": null,
+  "best_checkpoint": null,
+  "final_eval_loss": 0.2300240397453308,
+  "max_vram_gb": 10.69,
+  "log_history": [
+    {
+      "loss": 0.21622250080108643,
+      "grad_norm": 5.6875,
+      "learning_rate": 1.879473751206489e-05,
+      "epoch": 2.5,
+      "step": 5
+    },
+    {
+      "loss": 0.04768300354480744,
+      "grad_norm": 0.72265625,
+      "learning_rate": 1.2454854871407993e-05,
+      "epoch": 5.0,
+      "step": 10
+    },
+    {
+      "eval_loss": 0.19081120193004608,
+      "eval_runtime": 2.9783,
+      "eval_samples_per_second": 5.372,
+      "eval_steps_per_second": 5.372,
+      "epoch": 5.0,
+      "step": 10
+    },
+    {
+      "loss": 0.010520088672637939,
+      "grad_norm": 0.038330078125,
+      "learning_rate": 4.530518418775734e-06,
+      "epoch": 7.5,
+      "step": 15
+    },
+    {
+      "loss": 0.007174835354089737,
+      "grad_norm": 0.0308837890625,
+      "learning_rate": 1.3638696597277678e-07,
+      "epoch": 10.0,
+      "step": 20
+    },
+    {
+      "eval_loss": 0.2300240397453308,
+      "eval_runtime": 1.8838,
+      "eval_samples_per_second": 8.493,
+      "eval_steps_per_second": 8.493,
+      "epoch": 10.0,
+      "step": 20
+    },
+    {
+      "train_runtime": 459.1568,
+      "train_samples_per_second": 0.697,
+      "train_steps_per_second": 0.044,
+      "total_flos": 3600316667573760.0,
+      "train_loss": 0.07040010709315539,
+      "epoch": 10.0,
+      "step": 20
+    },
+    {
+      "eval_loss": 0.2300240397453308,
+      "eval_runtime": 1.7765,
+      "eval_samples_per_second": 9.006,
+      "eval_steps_per_second": 9.006,
+      "epoch": 10.0,
+      "step": 20
+    }
+  ]
+}
